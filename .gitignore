@@ -52,4 +52,6 @@ Thumbs.db
 
 # Sensitive files (auto-detected)
 .env
+.chat_history.json
+
 
