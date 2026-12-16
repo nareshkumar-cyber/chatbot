@@ -54,4 +54,7 @@ Thumbs.db
 .env
 .chat_history.json
 
-
+# Streamlit secrets & workspace artifacts
+.streamlit/secrets.toml
+.mercury/
+day5/
